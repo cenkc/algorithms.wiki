@@ -1,3 +1,5 @@
+| PROBLEM DESCR. | SOLUTION | DIFFICULTY | RELATED TOPICS | ADDITIONAL INFO |
+|---:|:---|:---|:---|:---|
 | [*Misc*](https://en.wikipedia.org/wiki/Bubble_sort) | [Bubble Sort](https://github.com/cenkc/algorithms/blob/main/misc/src/algorithms/sorting/BubbleSort.java) | :green_circle:*Easy* | [*Bubble Sort*]() | Algorithms / Sorting |
 | [*Misc*](https://en.wikipedia.org/wiki/Insertion_sort) | [Insertion Sort](https://github.com/cenkc/algorithms/blob/main/misc/src/algorithms/sorting/InsertionSort.java) | :green_circle:*Easy* | [*Insertion Sort*]() | Algorithms / Sorting |
 | [*Misc*](https://en.wikipedia.org/wiki/Merge_sort) | [Merge Sort](https://github.com/cenkc/algorithms/blob/main/misc/src/algorithms/sorting/MergeSort.java) | :green_circle:*Easy* | [*Merge Sort*]() | Algorithms / Sorting |
