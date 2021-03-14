@@ -1,0 +1,3 @@
+| PROBLEM DESCR. | SOLUTION | DIFFICULTY | RELATED TOPICS | ADDITIONAL INFO |
+|---:|:---|:---|:---|:---|
+| [*LeetCode*](https://leetcode.com/problems/maximum-subarray/) | [53. Maximum Subarray](https://github.com/cenkc/algorithms/blob/main/leetcode/src/algorithms/MaximumSubarray.java) | :green_circle:*Easy* | [*Array*](https://leetcode.com/tag/array/), [*Divide and Conquer*](https://leetcode.com/tag/divide-and-conquer/), [*Dynamic Programming*](https://leetcode.com/tag/dynamic-programming/) | Problem Set / Algorithms |
