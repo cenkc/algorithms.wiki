@@ -1,1 +1,3 @@
-aaa
+| PROBLEM DESCR. | SOLUTION | DIFFICULTY | RELATED TOPICS | ADDITIONAL INFO |
+|---:|:---|:---|:---|:---|
+| [*LeetCode*](https://leetcode.com/problems/delete-node-in-a-linked-list/) | [237. Delete Node in a Linked List](https://github.com/cenkc/algorithms/blob/main/leetcode/src/algorithms/DeleteNodeInALinkedList.java) | :green_circle:*Easy* | [*Linked List*](https://leetcode.com/tag/linked-list/) | Problem Set / Algorithms |
