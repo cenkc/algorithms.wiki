@@ -1,1 +1,19 @@
 Welcome to the algorithms wiki!
+
+| Problem Tags  |
+|---|
+|[Binary Search](https://github.com/cenkc/algorithms/wiki/Binary-Search)   |
+|[Breadth First Search (BFS)](https://github.com/cenkc/algorithms/wiki/Breadth-First-Search-(BFS)) _(Both BSTs and Graphs)_   |
+|[Depth First Search (DFS)](https://github.com/cenkc/algorithms/wiki/Depth-First-Search-(DFS)) _(Both BSTs and Graphs)_   |
+|[Divide and Conquer](https://github.com/cenkc/algorithms/wiki/Divide-and-Conquer)   |
+|[Dynamic Programming](https://github.com/cenkc/algorithms/wiki/Dynamic-Programming)   |
+|[Graph](https://github.com/cenkc/algorithms/wiki/Graph)   |
+|[Greedy](https://github.com/cenkc/algorithms/wiki/Greedy)   |
+|[Linked List](https://github.com/cenkc/algorithms/wiki/Linked-List)   |
+|[Sliding Window](https://github.com/cenkc/algorithms/wiki/Sliding-Window)   |
+|[Sorting](https://github.com/cenkc/algorithms/wiki/Sorting)  |
+|[Tree](https://github.com/cenkc/algorithms/wiki/Tree)   |
+
+| _[Common Pitfalls & Notes](https://github.com/cenkc/algorithms/wiki/Notes)_  |
+|---|
+|_[Integer.MAX_VALUE and Integer.MIN_VALUE usages](https://github.com/cenkc/algorithms/wiki/Notes#integermax_value-and-integermin_value-usages)_   |
