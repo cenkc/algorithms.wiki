@@ -21,7 +21,7 @@ In line #5, we try to add `-2` `(nums[0])` to it. So the `"preSum + nums[i]"` be
 
 There's two different approaches to avoid this situation: 
 
-a) We can use the given constraints. In the example, one of the constraints supplied is `"-10^5 <= nums[i] <= 10^5"`. So we can initialize `preSum` and `finalSum` accordingly:
+a) We can use the given constraints. In the example, one of the constraints given is `"-10^5 <= nums[i] <= 10^5"`. So we can initialize `preSum` and `finalSum` accordingly:
 
 ```
 2        int preSum = -100000; // -10^5
