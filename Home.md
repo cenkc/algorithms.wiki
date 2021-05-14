@@ -1,4 +1,4 @@
-Welcome to the algorithms wiki!
+# Algorithms ([LeetCode](https://github.com/cenkc/algorithms#LeetCode), [HackerRank](https://github.com/cenkc/algorithms#hackerrank), [Codility](https://github.com/cenkc/algorithms#codility) & [Miscellaneous](https://github.com/cenkc/algorithms#miscellaneous) studies & solutions)
 
 | Problem Tags  |
 |---|
