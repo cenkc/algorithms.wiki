@@ -1,3 +1,4 @@
 | PROBLEM DESCR. | SOLUTION | DIFFICULTY | RELATED TOPICS | ADDITIONAL INFO |
 |---:|:---|:---|:---|:---|
 | [*LeetCode*](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) | [230. Kth Smallest Element in a BST](https://github.com/cenkc/algorithms/blob/main/leetcode/src/algorithms/KthSmallestElementInABST.java) | :orange_circle:*Medium* | [*Binary Search*](https://leetcode.com/tag/binary-search/), [*Tree*](https://leetcode.com/tag/tree/) | Problem Set / Algorithms |
+| [*LeetCode*](https://leetcode.com/problems/binary-search/) | [704. Binary Search](https://github.com/cenkc/algorithms/blob/main/leetcode/src/algorithms/BinarySearch.java) | :green_circle:*Medium* | [*Array*](https://leetcode.com/tag/array/), [*Binary Search*](https://leetcode.com/tag/binary-search/) | Problem Set / Algorithms |
