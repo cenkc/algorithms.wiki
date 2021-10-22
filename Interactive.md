@@ -1,0 +1,3 @@
+| PROBLEM DESCR. | SOLUTION | DIFFICULTY | RELATED TOPICS | ADDITIONAL INFO |
+|---:|:---|:---|:---|:---|
+| [*LeetCode*](https://leetcode.com/problems/first-bad-version/) | [278. First Bad Version](https://github.com/cenkc/algorithms/blob/main/leetcode/src/algorithms/FirstBadVersion.java) | :green_circle:*Easy* | [*Binary Search*](https://leetcode.com/tag/binary-search/), [*Interactive*](https://leetcode.com/tag/interactive/) | Problem Set / Algorithms |
