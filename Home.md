@@ -3,6 +3,7 @@
 | Problem Tags  |
 |---|
 |[Binary Search](https://github.com/cenkc/algorithms/wiki/Binary-Search)   |
+|[Binary Tree](https://github.com/cenkc/algorithms/wiki/Binary-Tree)   |
 |[Breadth First Search (BFS)](https://github.com/cenkc/algorithms/wiki/Breadth-First-Search-(BFS)) _(Both BSTs and Graphs)_   |
 |[Depth First Search (DFS)](https://github.com/cenkc/algorithms/wiki/Depth-First-Search-(DFS)) _(Both BSTs and Graphs)_   |
 |[Divide and Conquer](https://github.com/cenkc/algorithms/wiki/Divide-and-Conquer)   |
