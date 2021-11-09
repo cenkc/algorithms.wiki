@@ -1,0 +1,3 @@
+| PROBLEM DESCR. | SOLUTION | DIFFICULTY | RELATED TOPICS | ADDITIONAL INFO |
+|---:|:---|:---|:---|:---|
+| [*LeetCode*](https://leetcode.com/problems/binary-tree-maximum-path-sum/) | [124. Binary Tree Maximum Path Sum](https://github.com/cenkc/algorithms/blob/main/leetcode/src/algorithms/BinaryTreeMaxPathSum.java) | :red_circle:*Hard* | [*Dynamic Programming*](https://leetcode.com/tag/dynamic-programming/), [*Tree*](https://leetcode.com/tag/tree/), [*Depth-first Search*](https://leetcode.com/tag/depth-first-search/), [*Binary Tree*](https://leetcode.com/tag/binary-tree/) | Problem Set / Algorithms |
