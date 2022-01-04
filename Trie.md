@@ -1,0 +1,3 @@
+| PROBLEM DESCR. | SOLUTION | DIFFICULTY | RELATED TOPICS | ADDITIONAL INFO |
+|---:|:---|:---|:---|:---|
+| [*LeetCode*](https://leetcode.com/problems/implement-trie-prefix-tree/) | [208. Implement Trie (Prefix Tree)](https://github.com/cenkc/algorithms/blob/main/leetcode/src/algorithms/Trie.java) | :orange_circle:*Medium* | [*Hash Taable* ](https://leetcode.com/tag/hash-table/), [*String* ](https://leetcode.com/tag/string/), [*Design* ](https://leetcode.com/tag/design/), [*Trie* ](https://leetcode.com/tag/trie/) | Problem Set / Algorithms |
