@@ -15,6 +15,7 @@
 |[Sliding Window](https://github.com/cenkc/algorithms/wiki/Sliding-Window)   |
 |[Sorting](https://github.com/cenkc/algorithms/wiki/Sorting)  |
 |[Tree](https://github.com/cenkc/algorithms/wiki/Tree)   |
+|[Trie](https://github.com/cenkc/algorithms/wiki/Trie)   |
 
 | _[Common Pitfalls & Notes](https://github.com/cenkc/algorithms/wiki/Notes)_  |
 |---|
