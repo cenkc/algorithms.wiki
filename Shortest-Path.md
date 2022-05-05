@@ -1,1 +1,3 @@
-sdfasd
+| PROBLEM DESCR. | SOLUTION | DIFFICULTY | RELATED TOPICS | ADDITIONAL INFO |
+|---:|:---|:---|:---|:---|
+| [*Misc*](https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm) | [Dijkstra's Algorithm](https://github.com/cenkc/algorithms/blob/main/misc/src/algorithms/shortestpath/Dijkstra.java) | :green_circle:*Easy* | [*Shortest Path*](https://github.com/cenkc/algorithms/wiki/Shortest-Path) | Algorithms / Shortest Path |
