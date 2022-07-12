@@ -13,6 +13,8 @@
 |[Interactive](https://github.com/cenkc/algorithms/wiki/Interactive)   |
 |[Linked List](https://github.com/cenkc/algorithms/wiki/Linked-List)   |
 |[Minimum Spanning Tree - MST](https://github.com/cenkc/algorithms/wiki/Minimum-Spanning-Tree---MST)   |
+|[Notes](https://github.com/cenkc/algorithms/wiki/Notes)   |
+|[Shortest Path](https://github.com/cenkc/algorithms/wiki/Shortest-Path)   |
 |[Sliding Window](https://github.com/cenkc/algorithms/wiki/Sliding-Window)   |
 |[Sorting](https://github.com/cenkc/algorithms/wiki/Sorting)  |
 |[Tree](https://github.com/cenkc/algorithms/wiki/Tree)   |
