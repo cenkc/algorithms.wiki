@@ -1,1 +1,3 @@
-sdfsd
+| PROBLEM DESCR. | SOLUTION | DIFFICULTY | RELATED TOPICS | ADDITIONAL INFO |
+|---:|:---|:---|:---|:---|
+| [*Misc*](https://en.wikipedia.org/wiki/Prim%27s_algorithm) | [Prim's Algorithm](https://github.com/cenkc/algorithms/blob/main/misc/src/algorithms/mst/PrimMST.java) | :green_circle:*Easy* | [*Minimum Spanning Tree - MST*](https://github.com/cenkc/algorithms/wiki/Minimum-Spanning-Tree---MST) | Algorithms / Minimum Spanning Tree - MST |
