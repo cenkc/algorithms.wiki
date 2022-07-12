@@ -12,6 +12,7 @@
 |[Greedy](https://github.com/cenkc/algorithms/wiki/Greedy)   |
 |[Interactive](https://github.com/cenkc/algorithms/wiki/Interactive)   |
 |[Linked List](https://github.com/cenkc/algorithms/wiki/Linked-List)   |
+|[Minimum Spanning Tree - MST](https://github.com/cenkc/algorithms/wiki/Minimum-Spanning-Tree---MST)   |
 |[Sliding Window](https://github.com/cenkc/algorithms/wiki/Sliding-Window)   |
 |[Sorting](https://github.com/cenkc/algorithms/wiki/Sorting)  |
 |[Tree](https://github.com/cenkc/algorithms/wiki/Tree)   |
